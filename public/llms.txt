@@ -1,0 +1,32 @@
+# Penstroke
+
+> A free browser tool that turns a drawn or typed signature into an animated SVG that writes itself, or a transparent PNG.
+
+Penstroke runs entirely in the browser. There is no account, and signatures are never uploaded.
+
+## What it does
+
+- Draw: sign with a mouse, trackpad, finger or stylus. Shaky lines are smoothed when the pen lifts.
+- Type: write a name in Parisienne, Great Vibes, Alex Brush, Oooh Baby or Mrs Saint Delafield. It is written stroke by stroke, like real handwriting.
+- Replay: watch the signature being written.
+- Colour: use a preset ink or any hex colour. The whole signature shares one colour.
+- Export: download an animated SVG or a transparent PNG, or copy the SVG code.
+
+## About the SVG
+
+- It is one file with no scripts and no font files.
+- It animates with CSS, plays once when it loads, and ends on the finished signature.
+- It works in an img tag: `<img src="signature.svg" alt="Your name" />`
+- Apps that don't support SVG animation show the finished signature.
+
+## Limits
+
+- It makes an image of a signature. It does not sign documents or provide a legally verified e-signature.
+- It has no API. Signatures are made by a person in the browser.
+- Signatures are not saved. Reloading the page clears them.
+
+## Links
+
+- [Open Penstroke](https://sign.heyaviral.com): the app
+- [Source code](https://github.com/aviralj02/penstroke): Next.js and TypeScript
+- [Aviral Jain](https://heyaviral.com): the maker
