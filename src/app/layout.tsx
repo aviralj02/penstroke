@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { Schibsted_Grotesk } from "next/font/google";
 import { AUTHOR, SITE } from "@/constants/site";
@@ -39,7 +40,10 @@ export const viewport: Viewport = { themeColor: SITE.background, colorScheme: "l
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${grotesk.variable} h-full antialiased`}>
-      <body className="bg-paper text-[15px] font-medium font-sans text-ink">{children}</body>
+      <body className="bg-paper text-[15px] font-medium font-sans text-ink">
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
