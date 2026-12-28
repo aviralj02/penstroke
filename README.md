@@ -106,3 +106,7 @@ Built with [Next.js](https://nextjs.org), [React](https://react.dev), [Tailwind 
 ## Font credits
 
 [Parisienne](public/fonts/parisienne.LICENSE.txt), [Great Vibes](public/fonts/great-vibes.LICENSE.txt), [Alex Brush](public/fonts/alex-brush.LICENSE.txt), [Oooh Baby](public/fonts/oooh-baby.LICENSE.txt) and [Mrs Saint Delafield](public/fonts/mrs-saint-delafield.LICENSE.txt) are used under the SIL Open Font License. Each licence sits beside its font in `public/fonts`.
+
+## Licence
+
+The code is released under the [MIT licence](LICENSE). The fonts keep their own licences, listed above.
